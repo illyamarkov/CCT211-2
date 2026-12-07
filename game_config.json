@@ -1,0 +1,423 @@
+{
+  "title": "Chatllionaire!",
+  "subtitle": "A trading game on Pluke, 215 in tenture, in the spiral of Kin Dza Dza",
+  "starting_planet": "pluke",
+  "goal": {
+    "item": "Gravitsappa",
+    "price": 25000,
+    "planet": "chatlan"
+  },
+  "start": {
+    "cash": 1200,
+    "cargo": 120,
+    "fuel": 100,
+    "max_fuel": 100,
+    "care": 100,
+    "days": 30
+  },
+  "loan": {
+    "amount": 1000,
+    "interest": 60,
+    "limit": 6000
+  },
+  "bank": {
+    "savings_rate": 0.02,
+    "loan_rate": 0.05,
+    "max_loan": 5000
+  },
+  "care": {
+    "decay": 4,
+    "eat_cost": 40,
+    "eat_amount": 20,
+    "rest_cost": 80,
+    "rest_amount": 40
+  },
+  "insurance": {
+    "cost": 400
+  },
+  "market": {
+    "event_chance": 0.4,
+    "ai_trades": [
+      1,
+      3
+    ],
+    "ai_size": [
+      5,
+      12
+    ],
+    "regen": 0.25,
+    "noise": [
+      0.9,
+      1.1
+    ],
+    "stock": 160
+  },
+  "goods": {
+    "water": {
+      "name": "Water",
+      "price": 14,
+      "description": "Water. You can drink it, or you can sell it. On Pluke everyone wants it and nobody has it. The Potsak will tell you both things in the same breath."
+    },
+    "food": {
+      "name": "Food",
+      "price": 20,
+      "description": "Food. The kind that keeps you alive and the kind that makes you wish you were not alive. Ask what is in it. Do not ask twice."
+    },
+    "ore": {
+      "name": "Ore",
+      "price": 25,
+      "description": "Ore. Heavy and dirty. Ten has plenty. Pluke has none. That is the whole business, my friend."
+    },
+    "parts": {
+      "name": "Parts",
+      "price": 60,
+      "description": "Parts. A bolt here and a spring there. Then a pepelats that still makes a noise when you start it."
+    },
+    "medicine": {
+      "name": "Medicine",
+      "price": 90,
+      "description": "Medicine. The Ecilop always want it. Do not ask what for. They will tell you a long story and then file a report."
+    },
+    "electronics": {
+      "name": "Electronics",
+      "price": 120,
+      "description": "Electronics. Little lights that blink. Chatlan makes them. Pluke wants them. Chatl follows."
+    },
+    "matches": {
+      "name": "Kitse",
+      "price": 150,
+      "description": "Kitse. Matches. A whole box is a fortune. Half a match is a Gravitsappa. Do not lose the box."
+    },
+    "fuel": {
+      "name": "Fuel",
+      "price": 50,
+      "description": "Fuel. It burns. Without it you sit on the sand and talk to the Potsak about the weather."
+    }
+  },
+  "planets": {
+    "pluke": {
+      "name": "Pluke",
+      "sprite": "desert",
+      "description": "Pluke, 215 in tenture. Sand and sun. The Etsikh is the tallest building. The Potsaks wear the tsak. The Chatlanians do not.",
+      "fuel": 4,
+      "mods": {
+        "water": 2.0,
+        "food": 1.5,
+        "ore": 0.6,
+        "parts": 1.4,
+        "medicine": 1.8,
+        "electronics": 1.7,
+        "matches": 2.0,
+        "fuel": 1.3
+      },
+      "lore": "Pluke, or Pluk in the old charts, is 215 in the tenture, in the galactic spiral of Kin Dza Dza. There is sun and there is sand. The Etsikh is a box for prisoners. The guy is in one for thirty days. Do not ask him why. He will tell you anyway."
+    },
+    "chatlan": {
+      "name": "Chatlan",
+      "sprite": "terran",
+      "description": "Chatlan. Green world. Trousers decide who you are. Yellow trousers are somebody and crimson trousers are somebody with money. Unranked trousers mean the interest is high and the respect is low.",
+      "fuel": 10,
+      "mods": {
+        "water": 0.9,
+        "food": 0.9,
+        "ore": 0.9,
+        "parts": 0.6,
+        "medicine": 0.9,
+        "electronics": 0.5,
+        "matches": 0.6,
+        "fuel": 0.9
+      },
+      "lore": "On Chatlan your trousers speak for you. A Gravitsappa dealer works near the port. They say it costs half a match. They say the other half is for the box. Nobody shows you the box."
+    },
+    "potsak": {
+      "name": "Potsak",
+      "sprite": "alien",
+      "description": "Potsak. Too many people and not enough everything else. Cheap water and cheap food. A Potsak will explain the price of both for an hour.",
+      "fuel": 6,
+      "mods": {
+        "water": 0.4,
+        "food": 0.4,
+        "ore": 1.1,
+        "parts": 1.2,
+        "medicine": 1.2,
+        "electronics": 1.3,
+        "matches": 1.4,
+        "fuel": 1.0
+      },
+      "lore": "Potsak has too many people and not enough everything else. Off-worlders call it Patsak. Do not correct them. The Potsak are already correcting each other."
+    },
+    "ecilop": {
+      "name": "Ecilop",
+      "sprite": "ice",
+      "description": "Ecilop. Cold world. Everyone watches. Medicine is cheap. Everything else is a report.",
+      "fuel": 9,
+      "mods": {
+        "water": 1.2,
+        "food": 1.3,
+        "ore": 1.3,
+        "parts": 1.0,
+        "medicine": 0.5,
+        "electronics": 0.8,
+        "matches": 1.2,
+        "fuel": 0.8
+      },
+      "lore": "The Ecilop do not trade. They confiscate, then they file a report, then they ask why you are still standing there. Medicine is the only thing they sell cheaply. Do not ask what for."
+    },
+    "kyu": {
+      "name": "Kyu",
+      "sprite": "gas",
+      "description": "Kyu. A gas giant with one market and a name that is not a name. Fuel is cheap. The rest is not.",
+      "fuel": 14,
+      "mods": {
+        "water": 1.5,
+        "food": 1.4,
+        "ore": 0.9,
+        "parts": 0.8,
+        "medicine": 1.1,
+        "electronics": 0.9,
+        "matches": 1.0,
+        "fuel": 0.4
+      },
+      "lore": "Nobody remembers why the station is called Kyu. The docking fee is low and the fuel is cheap. The man at the pump says Kyu when you ask a question. Maybe it is an answer. Maybe it is an oath. Do not say it in company."
+    },
+    "ten": {
+      "name": "Ten",
+      "sprite": "lava",
+      "description": "Ten. Hot rock. Ore is cheap. Air is not. There is one bar and two shifts. The safety poster is very optimistic.",
+      "fuel": 8,
+      "mods": {
+        "water": 1.9,
+        "food": 1.6,
+        "ore": 0.3,
+        "parts": 1.2,
+        "medicine": 1.4,
+        "electronics": 1.2,
+        "matches": 1.3,
+        "fuel": 0.7
+      },
+      "lore": "Ten is a mining colony with one bar and two shifts. The poster says the air is fine. The ore is cheap. The water is not. The miners say Ten is a good place if you do not breathe."
+    }
+  },
+  "races": {
+    "potsak": {
+      "name": "Potsak",
+      "description": "Potsak. The respect is missing. You have a pepelats and a debt. This is the hard mode, my friend.",
+      "cash": 0,
+      "interest": 0
+    },
+    "chatlanin": {
+      "name": "Chatlanin",
+      "description": "Chatlanin. You start with a little more chatl and a little less interest.",
+      "cash": 500,
+      "interest": -20
+    },
+    "ecilop": {
+      "name": "Ecilop",
+      "description": "Ecilop. The bank gives you a police discount. Everyone still hates you. The discount is real. The hate is also real.",
+      "cash": 1000,
+      "interest": -40
+    }
+  },
+  "pants": {
+    "unranked": {
+      "name": "Unranked",
+      "description": "Unranked. The hardest trousers. The interest is high and the respect is low. The Etsikh is always open.",
+      "cash": 0,
+      "interest": 0
+    },
+    "yellow": {
+      "name": "Yellow",
+      "description": "Yellow trousers mean you are somebody. Not a big somebody. A somebody who can pay the interest.",
+      "cash": 300,
+      "interest": -20
+    },
+    "crimson": {
+      "name": "Crimson",
+      "description": "Crimson trousers mean you are a somebody with money. The bank smiles and the guy smiles. You should not.",
+      "cash": 800,
+      "interest": -40
+    }
+  },
+  "ships": {
+    "hauler": {
+      "name": "Potsak Hauler",
+      "price": 4000,
+      "cargo": 150,
+      "sprite": "ship_freighter",
+      "description": "Potsak Hauler. Ugly and slow. There is space for cargo. The Potsak who sold it says it is a good ship. He is not lying. He is not telling the truth either."
+    },
+    "courier": {
+      "name": "Chatlan Courier",
+      "price": 10000,
+      "cargo": 170,
+      "sprite": "ship_courier",
+      "description": "Chatlan Courier. Fast enough to matter and big enough to make a profit. The yellow paint costs extra and does nothing."
+    },
+    "yacht": {
+      "name": "Yellow Yacht",
+      "price": 20000,
+      "cargo": 200,
+      "sprite": "ship_yacht",
+      "description": "Yellow Yacht. A ship for people with yellow trousers and no shame. The seats are warm and the engine is loud. Everyone sees you."
+    },
+    "interceptor": {
+      "name": "Ecilop Interceptor",
+      "price": 35000,
+      "cargo": 250,
+      "sprite": "ship_interceptor",
+      "description": "Ecilop Interceptor. Technically a police ship and technically stolen. The cargo hold is very large. Do not ask questions."
+    }
+  },
+  "events": [
+    {
+      "id": "storm",
+      "title": "Storm",
+      "text": "A storm comes. It takes the paint and one hundred chatl. The sand stays.",
+      "sprite": "planet_gas",
+      "weight": 3,
+      "effect": {
+        "type": "money",
+        "amount": -100
+      }
+    },
+    {
+      "id": "pirates",
+      "title": "Pirates",
+      "text": "Pirates come. They take some cargo. They say it is a toll. They do not say whose toll.",
+      "sprite": "character_pirate",
+      "weight": 3,
+      "effect": {
+        "type": "cargo_loss",
+        "amount": 4
+      }
+    },
+    {
+      "id": "tax_collector",
+      "title": "Tax Collector",
+      "text": "A tax collector comes. He is very polite. He takes a cut of your cash and asks if you have a receipt. You do not.",
+      "sprite": "character_diplomat",
+      "weight": 3,
+      "effect": {
+        "type": "money_percent",
+        "percent": -0.08
+      }
+    },
+    {
+      "id": "lucky_find",
+      "title": "Lucky Find",
+      "text": "You find a purse in the sand. There is no name. There is one hundred and fifty chatl. You look around. The sand does not care.",
+      "sprite": "character_baroness",
+      "weight": 2,
+      "effect": {
+        "type": "money",
+        "amount": 150
+      }
+    },
+    {
+      "id": "fuel_leak",
+      "title": "Fuel Leak",
+      "text": "A fuel line bursts. Fuel goes on the floor. The floor is sand. The sand does not help.",
+      "sprite": "ship_raider",
+      "weight": 2,
+      "effect": {
+        "type": "fuel",
+        "amount": -15
+      }
+    },
+    {
+      "id": "bad_food",
+      "title": "Bad Food",
+      "text": "You eat at the port. The food is a mistake. Your stomach says so and your face says so. Everyone agrees.",
+      "sprite": "character_scientist",
+      "weight": 2,
+      "effect": {
+        "type": "care",
+        "amount": -10
+      }
+    },
+    {
+      "id": "found_cargo",
+      "title": "Found Cargo",
+      "text": "A trader leaves three crates on your ramp. He says they are not his. They are now yours. Open one. It is cargo.",
+      "sprite": "character_trader",
+      "weight": 2,
+      "effect": {
+        "type": "gain_good",
+        "amount": 3
+      }
+    },
+    {
+      "id": "market_crash",
+      "title": "Market Crash",
+      "text": "A trading house collapses. It dumps matches on the local market. The price falls. The trader who owned the house is already gone.",
+      "sprite": "character_tycoon",
+      "weight": 2,
+      "effect": {
+        "type": "stock",
+        "good": "matches",
+        "amount": 30
+      }
+    },
+    {
+      "id": "police_search",
+      "title": "Police Search",
+      "text": "The Ecilop search the ship. They find nothing. They fine you eighty chatl for wasting their time. That is the report.",
+      "sprite": "character_droid",
+      "weight": 2,
+      "effect": {
+        "type": "money",
+        "amount": -80
+      }
+    },
+    {
+      "id": "good_sleep",
+      "title": "Good Sleep",
+      "text": "You sleep well. You wake up. This is unusual. Your self care improves.",
+      "sprite": "character_baroness",
+      "weight": 2,
+      "effect": {
+        "type": "care",
+        "amount": 10
+      }
+    },
+    {
+      "id": "fuel_dump",
+      "title": "Fuel Dump",
+      "text": "A dock worker tops up the tank. He says it is a gift. He says do not tell the supervisor. The pump is already running.",
+      "sprite": "character_trader",
+      "weight": 1,
+      "effect": {
+        "type": "fuel",
+        "amount": 20
+      }
+    },
+    {
+      "id": "quiet_day",
+      "title": "Quiet Day",
+      "text": "Nothing happens. The sand blows. The sun burns. A Potsak says it is a quiet day. It is not a compliment.",
+      "sprite": "planet_desert",
+      "weight": 3,
+      "effect": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "rumor",
+      "title": "Rumor",
+      "text": "A dock worker says the Gravitsappa is for sale on Chatlan. He says it costs half a match. He says the other half is a secret. Then he asks for a match.",
+      "sprite": "character_diplomat",
+      "weight": 1,
+      "effect": {
+        "type": "none"
+      }
+    }
+  ],
+  "ai_traders": [
+    "A man in yellow trousers",
+    "A Potsak with a cart",
+    "A tired courier",
+    "A Chatlanian official",
+    "A small droid",
+    "A smuggler with too many rings"
+  ]
+}

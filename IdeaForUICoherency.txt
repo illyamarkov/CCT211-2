@@ -1,0 +1,71 @@
+So, an issue with arbitrary UI placement is you tend to have very weird looking element placements and tend to have unequal gaps unless you track literally everything. My idea is a similar concept to how terminal viewers like TMUX solve this:
+
+Lets take some starting layout, which is easily divisible by 2, and preferably a power of 2:
+
+
+####
+####
+####
+####
+
+You can split it into:
+
+## | ##
+## | ##
+## | ##
+## | ##
+
+Then again into:
+
+## | ##
+## | ##
+-- | --
+## | ##
+## | ##
+
+And again and again:
+
+# | # | # | #
+# | # | # | #
+- | - | - | -
+# | # | # | #
+# | # | # | #
+
+# | # | # | #
+- | - | - | -
+# | # | # | #
+- | - | - | -
+# | # | # | #
+- | - | - | -
+# | # | # | #
+
+You get placements which are discrete positions on some arbitrary grid, which are also based on the initial screen size. This allows you to group those divisions into large sections, for example:
+
+# | # | D | D
+--|---|---|--
+# | E | D | D
+--|---|---|--
+# | E | E | E
+--|---|---|--
+A | D | C | C
+
+This ends up looking like:
+
+        D   D
+
+    E   D   D
+
+    E   E   E
+
+A   B   C   C
+
+Which compresses to the original:
+
+  DD
+ EDD
+ EEE
+ABCC
+
+Notice, this allows for all elements to exist on that same grid, and, have the depth of division as the bounds between those elements, which keeps a constant gap. Additionally, it allows for complex elements to look "normal" with the rest of the design. The design with only 16 elements does not capture the depth of division, but you can image a recursive depth of something like 16 would offer lots of freedom.
+
+This ended up being kind of a bad idea, so the approach was modified to place more trust on the designer instead of adapting to arbitrary window sizes. This was abandoned because resizing windows is unnecessary for the project.
